@@ -1,1 +1,3 @@
 otter-grader
+torch
+einops
